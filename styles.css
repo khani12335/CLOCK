@@ -1,0 +1,71 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+body {
+  min-height: 100vh;
+  background-color:aquamarine;
+}
+body,
+.time,
+.leftside,
+.rightside,.day,.date {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.rightside {
+  flex-direction: column;
+}
+.clock {
+  background-color: black;
+  color: #FAFAFA;
+  width: 400px;
+  height: 200px;
+  padding: 0px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px 5px rgba(0,0,0,1.5);
+}
+#hours {
+  font-size: 4rem;
+  font-weight: 600;
+}
+#dots {
+  font-size: 2rem;
+  font-weight: 800;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+#minutes {
+  font-size: 3rem;
+  font-weight: 600;
+}
+#second {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+#ampm {
+  font-size: 1.1rem;
+  font-weight: 300;
+  color: yellow;
+}
+.rightbottom{
+    margin-left: 30px;
+    transform: translateY(-6px);
+}
+#dd,#ddmmyy{
+    font-size: 1.5rem;
+    font-weight: 300;
+}
+.design{
+  transform: translateY(12px);
+  color: aqua;
+}
+#name{
+  border: 3px;
+  color: red;
+  border-radius: 2px solid;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
